@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Occasio Login</title>
+
+<link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <div class="left-content">
+            <h1>Occasio</h1>
+
+            <p>
+                Turning Every Occasion Into An Unforgettable Experience.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="login-box">
+
+            <h2>Login</h2>
+
+            <form>
+
+                <div class="input-group">
+                    <label>Select Role</label>
+
+                    <select id="roleSelect" required>
+                        <option value="">Choose Role</option>
+                        <option value="user">User</option>
+                        <option value="vendor">Vendor</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <div class="links">
+
+                <a href="register.html?type=user">
+                    Create User Account
+                </a>
+
+                <a href="register.html?type=vendor">
+                    Register As Vendor
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+</body>
+</html>
